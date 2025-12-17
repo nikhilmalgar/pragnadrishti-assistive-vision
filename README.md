@@ -111,15 +111,17 @@ To improve stability:
 
 ## 📁 Project Structure
 
-AI-Object-Finder/
+```
+pragnadrishti-assistive-vision/
 ├── final.py
 ├── requirements.txt
 ├── README.md
 └── images/
-├── flow_chart.png
-├── output1.jpg
-├── output2.jpg
-└── Vision-Integrated Camera System.jpg
+    ├── flow_chart.png
+    ├── output1.jpg
+    ├── output2.jpg
+    └── Vision-Integrated Camera System.jpg
+```
 
 ---
 
